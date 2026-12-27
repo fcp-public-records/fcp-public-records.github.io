@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="index, follow">
+<title>FCP Entities: Public Regulatory Filings Archive</title>
+<style>
+  :root { --ink:#1d1d1f; --muted:#5b5f66; --line:#d9dce1; --bg:#fbfbf9; --accent:#1f3a5f; --note:#f1f3f6; }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin:0; background:var(--bg); color:var(--ink); font-family: Georgia, "Times New Roman", serif; line-height:1.6; font-size:17px; }
+  header, main, footer { max-width: 980px; margin: 0 auto; padding: 0 18px; }
+  header { padding-top: 36px; border-bottom: 3px double var(--ink); padding-bottom: 18px; }
+  .kicker { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; text-transform: uppercase; letter-spacing: .12em; font-size: 12px; color: var(--muted); }
+  h1 { font-size: 2rem; line-height: 1.2; margin: 6px 0 8px; }
+  h2 { font-size: 1.45rem; margin: 44px 0 10px; padding-bottom: 6px; border-bottom: 1px solid var(--line); }
+  h3 { font-size: 1.15rem; margin: 26px 0 8px; }
+  .sub { color: var(--muted); margin: 0; }
+  nav { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 14px; margin-top: 14px; }
+  nav a { color: var(--accent); margin-right: 14px; display: inline-block; }
+  a { color: var(--accent); word-break: break-word; }
+  .note { background: var(--note); border-left: 4px solid var(--accent); padding: 10px 14px; margin: 16px 0; font-size: .95rem; }
+  ul.highlights li { margin-bottom: 8px; }
+  .tablewrap { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 12px 0 20px; }
+  table { border-collapse: collapse; width: 100%; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 14px; background: #fff; }
+  th, td { border: 1px solid var(--line); padding: 7px 9px; text-align: left; vertical-align: top; }
+  th { background: #e9ecf1; }
+  td.num, th.num { text-align: right; white-space: nowrap; }
+  ol.timeline { list-style: none; padding: 0; margin: 12px 0; border-left: 2px solid var(--line); }
+  ol.timeline li { position: relative; padding: 0 0 16px 20px; }
+  ol.timeline li::before { content: ""; position: absolute; left: -6px; top: 8px; width: 10px; height: 10px; border-radius: 50%; background: var(--accent); }
+  ol.timeline .date { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-weight: 600; font-size: 14px; color: var(--accent); display: block; }
+  .src { font-size: .88rem; color: var(--muted); }
+  footer { margin-top: 48px; padding-top: 16px; padding-bottom: 40px; border-top: 1px solid var(--line); color: var(--muted); font-size: .9rem; }
+  @media (max-width: 600px) { body { font-size: 16px; } h1 { font-size: 1.55rem; } }
+  @media print { nav { display: none; } body { background: #fff; } }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="kicker">Public-record archive &middot; Version 4 &middot; December 27, 2026</div>
+  <h1>Faris Capital Partners / FCP Entities: Public Regulatory Filings</h1>
+  <p class="sub">A neutral compilation of U.S. SEC Form D filings, Canadian SEDAR+ Form 45-106F1 reports, and related public records, with instructions so anyone can check each item independently.</p>
+  <nav aria-label="Sections">
+    <a href="#overview">Overview</a>
+    <a href="#plain">What these filings mean</a>
+    <a href="#highlights">Highlights</a>
+    <a href="#timeline">Timeline</a>
+    <a href="#sec">SEC Form D</a>
+    <a href="#sedar">SEDAR+ 45-106F1</a>
+    <a href="#other">Other public records</a>
+    <a href="#venice">Venice Park</a>
+    <a href="#jaxhistory">Jacksonville history</a>
+    <a href="#returns">Return claims</a>
+    <a href="#portfolio">Portfolio status</a>
+    <a href="#verify">Verify</a>
+    <a href="#changelog">Changelog</a>
+  </nav>
+</header>
+
+<main>
+
+<!-- ============================================================
+     SECTION: OVERVIEW & PURPOSE
+     ============================================================ -->
+<section id="overview">
+  <h2>Overview &amp; Purpose</h2>
+  <p>This page is a public-record archive maintained for independent verification. It lists information taken from regulatory filings and other public records relating to entities associated with Faris Capital Partners (FCP), and it links to the original sources wherever a public link exists.</p>
+  <p>The page draws no conclusions about any person or company. It records dates, figures, and filing details as they appear in the source documents, so that readers, investors, journalists, and regulators can review the records for themselves.</p>
+  <p>Figures are shown in the currency stated in each filing (USD for U.S. SEC filings, CAD for Ontario SEDAR+ filings). Where a filing is described as late, the comparison is against the 10-day filing deadline for a Report of Exempt Distribution under National Instrument 45-106, as described in the source material.</p>
+  <div class="note">Corrections are welcome. If any figure or date on this page does not match the underlying filing, the filing governs.</div>
+</section>
+<!-- END SECTION: OVERVIEW & PURPOSE -->
+
+
+<!-- ============================================================
+     SECTION: WHAT THESE FILINGS MEAN (PLAIN ENGLISH)
+     APPEND NEW PLAIN-ENGLISH POINTS: add a new <li> before the END comment.
+     ============================================================ -->
+<section id="plain">
+  <h2>What These Filings Mean (Plain English)</h2>
+  <p>You do not need a finance background to read these records. Here is what they say, in everyday language.</p>
+  <ol>
+    <li><strong>"Proudly Canadian" ads and the official filings.</strong> Local advertising has used the slogan "Proudly Canadian." On every Ontario SEDAR+ filing reviewed, Mark Faris is listed as a Director and Executive Officer with his residential jurisdiction listed as the United States of America. The four U.S. FCP funds reviewed are Delaware limited partnerships based at 999 Vanderbilt Beach Rd., Ste 200, Naples, Florida.</li>
+    <li><strong>What "Item 16" means.</strong> When a private fund raises money in the United States, it files a short public notice called a Form D with the SEC. Item 16 on that form asks how much of the money raised is estimated to go to the people running the deal (executive officers, directors, or promoters). On the two 2024 FCP filings, that estimate was $25,000 (0.2%). It was $850,000 (6.8%) in October 2025. On the July 8, 2026 FCP Holdings 03 US LP filing, it was $2,500,000 of an $11,500,000 offering (21.7%), which is more than 1 in every 5 dollars.</li>
+    <li><strong>What "9 to 15 months late" means.</strong> When a fund raises money from Ontario investors, Ontario rules require a report (Form 45-106F1) within 10 days. FCP Tampa 01 Ontario LP had nine raises between May and November 2024, totalling $2,253,145 CAD. All nine reports were certified on August 6, 2025, which is 9 to 15 months after the raises.</li>
+    <li><strong>Venice Park price figures (v3).</strong> The December 23, 2022 deed for Venice Park in Sarasota County carries $257,735.80 in documentary stamp tax, and the county Property Appraiser lists the recorded consideration as $36,819,400. FCP&rsquo;s archived Venice Park deal page and a September 19, 2023 blog post by Mark Faris state a &ldquo;Purchase Price&rdquo; of $62,300,000. The difference between the two figures is $25,480,600. Both figures are shown side by side below, without a conclusion about why they differ.</li>
+    <li><strong>Jacksonville property history (v3).</strong> Local news reported police calls, a condemned building and a city nuisance injunction at 8220 Dix Ellis Trail, a fire watch at 8255 Dix Ellis Trail, and fire-marshal and code findings at 5649 Cagle Road. FCP&rsquo;s archived deal pages describe the three buildings as &ldquo;3 Hotel buildings &hellip; Mid-1980&rsquo;s garden style&rdquo; and do not mention those reports.</li>
+    <li><strong>Archived return claims (v4).</strong> Wayback Machine snapshots from December 6, 2023 to October 8, 2024 show FCP&rsquo;s three Jacksonville &ldquo;Elevate&rdquo; deal pages listing &ldquo;Projected Average Annualized Returns 22%&rdquo; (Baymeadows East and West) or &ldquo;Projected Annual Rate of Return 22.0%&rdquo; (Southside), with &ldquo;Equity Multiple 2X+&rdquo; over a &ldquo;5 Years&rdquo; hold, and no disclaimer text on those snapshots. All three pages now return 404 on FCP&rsquo;s live site. On May 27, 2026, the senior lender filed an $18,000,000 foreclosure against two of the Jacksonville ownership entities. Final investor outcomes depend on the foreclosure or any workout, and on investor statements that are not public. Other FCP deals showed projected returns of 18.50% to 20.8%, and a Newnan video described 20.03% to 22.63% depending on investment size.</li>
+    <!-- APPEND NEW PLAIN-ENGLISH POINTS HERE -->
+  </ol>
+</section>
+<!-- END SECTION: WHAT THESE FILINGS MEAN -->
+
+
+<!-- ============================================================
+     SECTION: KEY VERIFIED HIGHLIGHTS
+     APPEND NEW HIGHLIGHTS: add a new <li> before the END comment.
+     ============================================================ -->
+<section id="highlights">
+  <h2>Key Verified Highlights</h2>
+  <ul class="highlights">
+    <li><strong>Four U.S. SEC Form D filings</strong> were reviewed for four Delaware limited partnerships, all listing the same address: 999 Vanderbilt Beach Rd., Ste 200, Naples, FL 34108. Each offering was made under Rule 506(c) with a stated minimum investment of $100,000 USD.</li>
+    <li><strong>Estimated payments to insiders (Form D, Item 16)</strong> were reported as $25,000 (0.2%) on the January 2024 FCP Tampa 01 US LP filing and $25,000 (0.2%) on the March 2024 FCP Charleston Portfolio 01 US LP filing; $850,000 (6.8%) on the October 2025 FCP Holdings 02 US LP filing; and $2,500,000 (21.7% of the $11,500,000 offering) on the July 8, 2026 FCP Holdings 03 US LP filing.</li>
+    <li><strong>FCP Tampa 01 Ontario LP</strong> (SEDAR+ profile 000103368): nine distributions between May and November 2024 totalling <strong>$2,253,145.00 CAD</strong>, all certified on August 6, 2025 (and filed around August 11, 2025), which the source material describes as 9 to 15 months after the distributions.</li>
+    <li><strong>FCP Holdings 02 Ontario LP</strong> (SEDAR+ profile 000110560): three distributions between December 2025 and February 2026. The December 11, 2025 distribution was certified December 23, 2025, described in the source material as 2 days late.</li>
+    <li><strong>Dealer change:</strong> the 2024 Tampa 01 Ontario LP reports list Waverley Corporate Financial as the dealer, with fees of $250.00 to $4,500.00 per report. The late-2025 and 2026 Holdings 02 Ontario LP reports list Equivesto Canada Inc., at 1.5% commission.</li>
+    <li><strong>Related persons:</strong> Mark Faris and John Makarewicz are listed as related persons on all four U.S. Form D filings. Ian Djuric is listed on the January 2024 FCP Tampa 01 US LP filing only.</li>
+    <li><strong>SEC EDGAR check (v2):</strong> a search of SEC EDGAR found no Form D filings by FCP or Faris Capital entities beyond the four listed on this page.</li>
+    <li><strong>FCP Charleston Portfolio 01 Ontario LP</strong> (SEDAR+ profile 000103246): formed December 1, 2023, Barrie head office, assets listed at $5M to under $25M, auditor Zeifmans LLP, and <strong>0 public Form 45-106F1 filings listed</strong>.</li>
+    <li><strong>No SEDAR+ profiles</strong> were found for FCP Holdings 03 Ontario LP, FCP Holdings 04 Ontario LP, or FCP Charleston 02 Ontario LP.</li>
+    <li><strong>Duval County foreclosure (per a UniCourt public docket summary):</strong> Post Road Real Estate Finance LLC filed a foreclosure on May 27, 2026 against Jacksonville Portfolio Opportunity Phase I, L.P. and Phase III, L.P., over two loans totalling $18,000,000. A non-jury trial is set for June 21, 2027. The case number still needs to be confirmed on the Duval County Clerk's CORE system.</li>
+    <li><strong>Pinellas County Official Records:</strong> FCP Tampa 01 LP ("Faris Residences Largo") acquired its Largo property on March 26, 2024 for $17,500,000. No foreclosures or mechanic's liens were found.</li>
+    <li><strong>Venice Park (v3):</strong> the recorded consideration for the December 23, 2022 deed (instrument 2022200019) is $36,819,400, compared with the &ldquo;Purchase Price: $62,300,000&rdquo; on FCP&rsquo;s archived Venice Park deal page, a difference of $25,480,600. Sarasota County Clerk Official Records show zero foreclosures, lis pendens, or liens.</li>
+    <li><strong>Archived return claims (v4):</strong> FCP&rsquo;s three Jacksonville deal pages, archived December 6, 2023 to October 8, 2024 and now 404 on the live site, listed projected returns of 22% / 22.0% and an &ldquo;Equity Multiple 2X+&rdquo;, with no disclaimer text on those snapshots. The senior lender filed an $18,000,000 foreclosure on May 27, 2026.</li>
+    <li><strong>South Carolina deeds (v4):</strong> recorded consideration on the three verified SC deeds matches FCP&rsquo;s published purchase prices: Charleston portfolio $11,500,000 + $12,000,000 = $23,500,000; Strawberry Station $5,550,000; Georgetown $6,625,000. Georgia GIS confirms the owners of the Newnan and Smyrna parcels; Georgia deed prices were not retrieved (login required).</li>
+    <!-- APPEND NEW HIGHLIGHTS HERE -->
+  </ul>
+</section>
+<!-- END SECTION: KEY VERIFIED HIGHLIGHTS -->
+
+
+<!-- ============================================================
+     SECTION: CHRONOLOGICAL TIMELINE
+     APPEND NEW EVENTS: add a new <li> in date order before the END comment.
+     ============================================================ -->
+<section id="timeline">
+  <h2>Chronological Timeline</h2>
+  <ol class="timeline">
+    <li><span class="date">August 5, 2020</span><em>News4JAX</em> reported that tenants at the Zen Living complex (5649 Cagle Road, Jacksonville) were told to vacate after fire-marshal and code-enforcement inspections found unsafe conditions relating to electrical wiring and fire protection systems.</li>
+    <li><span class="date">April 21, 2022</span><em>News4JAX</em> reported 826 police calls for service since January 1, 2021, a condemned building, and a June 2021 city public-nuisance injunction at the extended-stay motel at 8220 Dix Ellis Trail, Jacksonville.</li>
+    <li><span class="date">August 2022</span>An Offering Memorandum dated August 2022, and a marketing deck dated August 8, 2022, relate to a "Jacksonville Portfolio Opportunity." The source material reports that neither document was found publicly indexed online.</li>
+    <li><span class="date">December 23, 2022</span>Sarasota County: Special Warranty Deed for Venice Park (instrument 2022200019, recorded December 27, 2022) from ADVENIR@MONTERREY, LLC to Venice Park Holdings, LP and three co-owners; recorded consideration $36,819,400. A Freddie Mac multifamily mortgage of $34,700,000.00 (Loan No. 509415547) was recorded the same day.</li>
+    <li><span class="date">July 25, 2023</span>SEDAR+ launched. The source material notes that pre-2023 Ontario Form 45-106F1 filings were submitted through the OSC Electronic Filing Portal and were mostly not migrated to SEDAR+ public search.</li>
+    <li><span class="date">September 19, 2023</span>FCP blog post by Mark Faris, &ldquo;Our VenicePark Property: Insights into a Successful Investment,&rdquo; refers to &ldquo;a purchase price of $62.3m or $256k per unit.&rdquo;</li>
+    <li><span class="date">September 20, 2023</span><em>Jacksonville Daily Record</em> reported that March&ndash;April 2023 eviction judgments for 8255 Dix Ellis Trail said the property was under a 24/7 &ldquo;Fire Watch.&rdquo;</li>
+    <li><span class="date">December 1, 2023</span>FCP Charleston Portfolio 01 Ontario LP (SEDAR+ profile 000103246) formed.</li>
+    <li><span class="date">January 24, 2024</span>FCP Tampa 01 US LP (CIK 0002005992) Form D signed/filed. Offering size $10,900,000 USD; $0 sold at filing.</li>
+    <li><span class="date">March 4, 2024</span>FCP Charleston Portfolio 01 US LP (CIK 0002013377) Form D signed/filed. Offering size $13,200,000 USD; $0 sold at filing.</li>
+    <li><span class="date">March 26, 2024</span>Pinellas County Official Records: FCP Tampa 01 LP ("Faris Residences Largo") acquired its Largo property for $17,500,000 (OR Book 22745, Page 1667). A Fannie Mae financing statement was recorded the same day.</li>
+    <li><span class="date">May 7, 2024 &ndash; November 4, 2024</span>Nine distributions by FCP Tampa 01 Ontario LP, totalling $2,253,145.00 CAD (see SEDAR+ ledger below).</li>
+    <li><span class="date">June 15 &ndash; July 6, 2024</span>Ontario Gazette: first round of notices of an application for an Act to revive Faris Team Mortgage Brokerage Corp. (Volume 157, Issues 24 to 27).</li>
+    <li><span class="date">November 23 &ndash; December 14, 2024</span>Ontario Gazette: second round of notices of the same application (Volume 157, Issues 47 to 50).</li>
+    <li><span class="date">August 6, 2025</span>All nine FCP Tampa 01 Ontario LP reports certified (filed around August 11, 2025).</li>
+    <li><span class="date">October 23, 2025</span>FCP Holdings 02 US LP (CIK 0002092693) Form D signed/filed. Offering size $12,500,000 USD; $11,090,000 sold at filing, from 23 investors.</li>
+    <li><span class="date">November 20, 2025</span>Bill Pr13, <em>An Act to revive Faris Team Mortgage Brokerage Corp</em>, received First Reading in the Ontario Legislature.</li>
+    <li><span class="date">December 2, 2025</span>Pinellas County Official Records: a further Fannie Mae financing statement recorded for the FCP Tampa 01 LP Largo property.</li>
+    <li><span class="date">December 11, 2025</span>FCP Holdings 02 Ontario LP distribution of $688,700.00 CAD; certified December 23, 2025.</li>
+    <li><span class="date">December 19, 2025</span>FCP Holdings 02 Ontario LP distribution of $413,430.00 CAD; certified December 23, 2025.</li>
+    <li><span class="date">February 20, 2026</span>FCP Holdings 02 Ontario LP distribution of $239,557.50 CAD; certified February 23, 2026.</li>
+    <li><span class="date">April 1, 2026</span>Bill Pr13 received Second and Third Reading.</li>
+    <li><span class="date">April 15, 2026</span>Bill Pr13 received Royal Assent (S.O. 2026, c. Pr3).</li>
+    <li><span class="date">May 27, 2026</span>Per a UniCourt public docket summary: Post Road Real Estate Finance LLC filed a foreclosure against Jacksonville Portfolio Opportunity Phase I, L.P. and Phase III, L.P. A Notice of Lis Pendens was docketed the same day (Book 21924, Pages 294&ndash;297).</li>
+    <li><span class="date">July 8, 2026</span>FCP Holdings 03 US LP (CIK 0002144056) Form D signed/filed. Offering size $11,500,000 USD; $0 sold at filing. Item 16 estimated payments to insiders: $2,500,000.</li>
+    <li><span class="date">August 2026</span>According to the source material, a Jacksonville investor update confirmed that Post Road Group had active foreclosure proceedings.</li>
+    <li><span class="date">September 2026</span>According to the source material, a Jacksonville investor update stated that investors' equity was underwater and that the 5% accrual was being cut off.</li>
+    <li><span class="date">December 27, 2026</span>A public records request to the Ontario Securities Commission covering 2022 through 2026 was submitted.</li>
+    <li><span class="date">June 21, 2027 (scheduled)</span>Per the UniCourt docket summary: non-jury trial set in the Post Road foreclosure, before Judge Virginia B. Norton.</li>
+    <!-- APPEND NEW TIMELINE EVENTS HERE (keep chronological order) -->
+  </ol>
+  <p class="src">Note: the August 2026 and September 2026 investor updates are private documents described in the source material; no public link to them is included here.</p>
+</section>
+<!-- END SECTION: CHRONOLOGICAL TIMELINE -->
+
+
+<!-- ============================================================
+     SECTION: U.S. SEC FORM D FILINGS TABLE
+     APPEND NEW FILINGS: add a new <tr> before the END comment.
+     ============================================================ -->
+<section id="sec">
+  <h2>U.S. SEC Form D Filings</h2>
+  <p>All four issuers are Delaware limited partnerships listing 999 Vanderbilt Beach Rd., Ste 200, Naples, FL 34108, offering under Rule 506(c), with a $100,000 USD minimum investment.</p>
+  <div class="tablewrap">
+  <table>
+    <thead>
+      <tr>
+        <th>U.S. Issuer (CIK)</th>
+        <th>Signed / Filed</th>
+        <th class="num">Offering Size (USD)</th>
+        <th>Sold at Filing</th>
+        <th>Related Persons</th>
+        <th class="num">Item 16: Estimated Payments to Insiders</th>
+        <th>SEC Filing</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>FCP Tampa 01 US LP (0002005992)</td>
+        <td>Jan 24, 2024</td>
+        <td class="num">$10,900,000</td>
+        <td>$0 (pre-sale)</td>
+        <td>Mark Faris, John Makarewicz, Ian Djuric</td>
+        <td class="num">$25,000 (0.2%)</td>
+        <td><a href="https://www.sec.gov/Archives/edgar/data/2005992/000200599224000001/xslFormDX01/primary_doc.xml" rel="noopener noreferrer">sec.gov filing</a></td>
+      </tr>
+      <tr>
+        <td>FCP Charleston Portfolio 01 US LP (0002013377)</td>
+        <td>Mar 4, 2024</td>
+        <td class="num">$13,200,000</td>
+        <td>$0 (pre-sale)</td>
+        <td>Mark Faris, John Makarewicz</td>
+        <td class="num">$25,000 (0.2%)</td>
+        <td><a href="https://www.sec.gov/Archives/edgar/data/2013377/000197264024000003/xslFormDX01/primary_doc.xml" rel="noopener noreferrer">sec.gov filing</a></td>
+      </tr>
+      <tr>
+        <td>FCP Holdings 02 US LP (0002092693)</td>
+        <td>Oct 23, 2025</td>
+        <td class="num">$12,500,000</td>
+        <td>$11,090,000 (23 investors)</td>
+        <td>Mark Faris, John Makarewicz</td>
+        <td class="num">$850,000 (6.8%)</td>
+        <td><a href="https://www.sec.gov/Archives/edgar/data/2092693/000209269325000001/xslFormDX01/primary_doc.xml" rel="noopener noreferrer">sec.gov filing</a></td>
+      </tr>
+      <tr>
+        <td>FCP Holdings 03 US LP (0002144056)</td>
+        <td>July 8, 2026</td>
+        <td class="num">$11,500,000</td>
+        <td>$0 (pre-sale)</td>
+        <td>Mark Faris, John Makarewicz</td>
+        <td class="num">$2,500,000 (21.7%)</td>
+        <td><a href="https://www.sec.gov/Archives/edgar/data/2144056/000214405626000001/xslFormDX01/primary_doc.xml" rel="noopener noreferrer">sec.gov filing</a></td>
+      </tr>
+      <!-- APPEND NEW SEC FORM D ROWS HERE -->
+    </tbody>
+  </table>
+  </div>
+  <p class="src"><strong>v2 check:</strong> A search of SEC EDGAR (company search and full-text search) confirmed no other Form D filings by FCP or Faris Capital entities beyond these four. Each of the four has only that one Form D on file, with no amendments.</p>
+  <p class="src">Full filing URLs:</p>
+  <ul class="src">
+    <li>https://www.sec.gov/Archives/edgar/data/2005992/000200599224000001/xslFormDX01/primary_doc.xml</li>
+    <li>https://www.sec.gov/Archives/edgar/data/2013377/000197264024000003/xslFormDX01/primary_doc.xml</li>
+    <li>https://www.sec.gov/Archives/edgar/data/2092693/000209269325000001/xslFormDX01/primary_doc.xml</li>
+    <li>https://www.sec.gov/Archives/edgar/data/2144056/000214405626000001/xslFormDX01/primary_doc.xml</li>
+  </ul>
+</section>
+<!-- END SECTION: U.S. SEC FORM D FILINGS TABLE -->
+
+
+<!-- ============================================================
+     SECTION: CANADIAN SEDAR+ FORM 45-106F1 LEDGERS
+     APPEND NEW REPORTS: add a new <tr> to the relevant issuer table.
+     APPEND NEW ISSUERS: copy one issuer block and paste it before the END comment.
+     ============================================================ -->
+<section id="sedar">
+  <h2>Canadian SEDAR+ Form 45-106F1 Ledgers</h2>
+  <p>Form 45-106F1 is the Report of Exempt Distribution filed with Canadian securities regulators. The reports below were filed on SEDAR+.</p>
+
+  <h3>FCP Tampa 01 Ontario LP (SEDAR+ Profile 000103368)</h3>
+  <div class="tablewrap">
+  <table>
+    <thead>
+      <tr>
+        <th>Distribution Date(s)</th>
+        <th>Certified / Filed Date</th>
+        <th class="num">Ontario Purchasers</th>
+        <th class="num">Amount Raised (CAD)</th>
+        <th>EMD / Dealer Paid</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td>May 7, 2024</td><td>Aug 6, 2025 (~15 mos late)</td><td class="num">1</td><td class="num">$68,525.00</td><td>Waverley Corporate Financial ($250.00)</td></tr>
+      <tr><td>May 23&ndash;24, 2024</td><td>Aug 6, 2025 (~14 mos late)</td><td class="num">2</td><td class="num">$302,074.00</td><td>Waverley Corporate Financial ($1,100.00)</td></tr>
+      <tr><td>June 10&ndash;14, 2024</td><td>Aug 6, 2025 (~14 mos late)</td><td class="num">2</td><td class="num">$481,635.00</td><td>Waverley Corporate Financial ($1,750.00)</td></tr>
+      <tr><td>June 24&ndash;28, 2024</td><td>Aug 6, 2025 (~13 mos late)</td><td class="num">3</td><td class="num">$273,360.00</td><td>Waverley Corporate Financial ($1,000.00)</td></tr>
+      <tr><td>July 5&ndash;9, 2024</td><td>Aug 6, 2025 (13 mos late)</td><td class="num">3</td><td class="num">$368,191.00</td><td>Waverley Corporate Financial ($4,500.00)</td></tr>
+      <tr><td>Aug 2&ndash;7, 2024</td><td>Aug 6, 2025 (12 mos late)</td><td class="num">2</td><td class="num">$207,275.00</td><td>Waverley Corporate Financial ($3,000.00)</td></tr>
+      <tr><td>Aug 14&ndash;16, 2024</td><td>Aug 6, 2025 (12 mos late)</td><td class="num">2</td><td class="num">$205,625.00</td><td>Waverley Corporate Financial ($3,000.00)</td></tr>
+      <tr><td>Oct 15, 2024</td><td>Aug 6, 2025 (10 mos late)</td><td class="num">1</td><td class="num">$138,050.00</td><td>Waverley Corporate Financial ($500.00)</td></tr>
+      <tr><td>Nov 4, 2024 (amended from Nov 14)</td><td>Aug 6, 2025 (9 mos late)</td><td class="num">1</td><td class="num">$208,410.00</td><td>Waverley Corporate Financial ($750.00)</td></tr>
+      <!-- APPEND NEW FCP TAMPA 01 ONTARIO LP ROWS HERE -->
+      <tr><th>Total (9 distributions)</th><th>All certified Aug 6, 2025</th><th></th><th class="num">$2,253,145.00</th><th></th></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="src">The total and the count of nine distributions are as stated in the source material. The source material also notes that the 2024 reports checked a box indicating Waverley was an "Employee of the issuer," and identifies Waverley Corporate Financial Services Ltd. as NRD 40620.</p>
+
+  <h3>FCP Holdings 02 Ontario LP (SEDAR+ Profile 000110560)</h3>
+  <div class="tablewrap">
+  <table>
+    <thead>
+      <tr>
+        <th>Distribution Date(s)</th>
+        <th>Certified / Filed Date</th>
+        <th class="num">Ontario Purchasers</th>
+        <th class="num">Amount Raised (CAD)</th>
+        <th>EMD / Dealer Paid</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td>Dec 11, 2025</td><td>Dec 23, 2025 (2 days late)</td><td class="num">3</td><td class="num">$688,700.00</td><td>Equivesto Canada Inc. ($10,330.50)</td></tr>
+      <tr><td>Dec 19, 2025</td><td>Dec 23, 2025</td><td class="num">3</td><td class="num">$413,430.00</td><td>Equivesto Canada Inc. ($6,201.45)</td></tr>
+      <tr><td>Feb 20, 2026</td><td>Feb 23, 2026</td><td class="num">2</td><td class="num">$239,557.50</td><td>Equivesto Canada Inc. ($3,593.36)</td></tr>
+      <!-- APPEND NEW FCP HOLDINGS 02 ONTARIO LP ROWS HERE -->
+    </tbody>
+  </table>
+  </div>
+  <p class="src">The source material identifies Equivesto Canada Inc. as NRD 63820 and describes its commission as 1.5%.</p>
+
+  <h3>Details common to the Ontario reports</h3>
+  <ul>
+    <li>Across the reports reviewed, Mark Faris is listed as Director and Executive Officer, with residential jurisdiction listed as United States of America.</li>
+    <!-- APPEND NEW COMMON DETAILS HERE -->
+  </ul>
+
+  <h3>FCP Charleston Portfolio 01 Ontario LP (SEDAR+ Profile 000103246)</h3>
+  <div class="tablewrap">
+  <table>
+    <thead><tr><th>Item</th><th>As listed on SEDAR+</th></tr></thead>
+    <tbody>
+      <tr><td>SEDAR+ profile</td><td>000103246</td></tr>
+      <tr><td>Formed</td><td>December 1, 2023</td></tr>
+      <tr><td>Head office</td><td>Barrie</td></tr>
+      <tr><td>Assets</td><td>$5M to under $25M</td></tr>
+      <tr><td>Auditor</td><td>Zeifmans LLP</td></tr>
+      <tr><td>Public Form 45-106F1 filings listed</td><td>0</td></tr>
+      <!-- APPEND NEW FCP CHARLESTON PORTFOLIO 01 ONTARIO LP DETAILS HERE -->
+    </tbody>
+  </table>
+  </div>
+  <p class="src">A profile with no Form 45-106F1 reports listed is recorded here as it appears. This page does not draw a conclusion about why.</p>
+
+  <h3>Ontario entity names with no SEDAR+ profile found</h3>
+  <ul>
+    <li>FCP Holdings 03 Ontario LP</li>
+    <li>FCP Holdings 04 Ontario LP</li>
+    <li>FCP Charleston 02 Ontario LP</li>
+    <!-- APPEND NEW ENTITY NAMES OR RESULTS HERE -->
+  </ul>
+
+  <h3>Other Canadian entity names not yet located in the records reviewed</h3>
+  <ul>
+    <li>FCP Holdings 01 Ontario LP (if one exists)</li>
+    <!-- APPEND NEW OTHER ENTITY NAMES HERE -->
+  </ul>
+
+  <!-- APPEND NEW ISSUER LEDGERS HERE -->
+</section>
+<!-- END SECTION: CANADIAN SEDAR+ FORM 45-106F1 LEDGERS -->
+
+
+<!-- ============================================================
+     SECTION: OTHER PUBLIC RECORDS
+     APPEND NEW PUBLIC RECORDS: add items before the END comment.
+     ============================================================ -->
+<section id="other">
+  <h2>Other Public Records</h2>
+  <h3>Bill Pr13 (Ontario Legislature)</h3>
+  <ul>
+    <li>Bill Pr13, <em>An Act to revive Faris Team Mortgage Brokerage Corp</em>, received First Reading on November 20, 2025.</li>
+    <li>It was not referred to Committee, because no letter requesting referral (signed by 1 Committee Member or 5 non-Committee Members) was received under Standing Order 89.</li>
+    <li>It received Second and Third Reading on April 1, 2026, and Royal Assent on April 15, 2026.</li>
+    <li>Ontario Gazette (v2): notices of the application for an Act to revive Faris Team Mortgage Brokerage Corp. ran in June&ndash;July 2024 (Volume 157, Issues 24 to 27: June 15, June 22, June 29 and July 6, 2024) and in November&ndash;December 2024 (Volume 157, Issues 47 to 50: November 23, November 30, December 7 and December 14, 2024). The notices were dated at Barrie.</li>
+    <li>Ontario Gazette (v2): the Royal Assent notice in Volume 159, Issue 17 (April 25, 2026) lists Royal Assent on April 15, 2026 for "Bill Pr13 An Act to revive Faris Team Mortgage Brokerage Corp." as S.O. 2026, Chapter Pr3.</li>
+    <li class="src">Gazette sources: <a href="https://www.ontario.ca/document/ontario-gazette-volume-157-issue-24-june-15-2024/applications-provincial-parliament" rel="noopener noreferrer">Volume 157, Issue 24</a>; <a href="https://www.ontario.ca/document/ontario-gazette-volume-157-issue-50-december-14-2024/applications-provincial-parliament" rel="noopener noreferrer">Volume 157, Issue 50</a>; <a href="https://www.ontario.ca/document/ontario-gazette-volume-159-issue-17-april-25-2026" rel="noopener noreferrer">Volume 159, Issue 17</a>.</li>
+    <!-- APPEND NEW BILL PR13 DETAILS HERE -->
+  </ul>
+
+  <h3>Duval County, Florida: Post Road foreclosure (UniCourt public docket summary)</h3>
+  <ul>
+    <li><strong>Source:</strong> a UniCourt public docket summary of the Duval County / Fourth Judicial Circuit docket (<a href="https://unicourt.com/case/fl-duv3-caseco81306659a72f-391944" rel="noopener noreferrer">UniCourt case page</a>). UniCourt is a third-party copy of court records. The Duval County Clerk's CORE system was not searched directly.</li>
+    <li><strong>Case:</strong> Post Road Real Estate Finance LLC vs. A&amp;S Capital LLC et al. Type: commercial foreclosure. Status: open. Judge: Virginia B. Norton.</li>
+    <li><strong>Filed:</strong> May 27, 2026, by Post Road Real Estate Finance LLC.</li>
+    <li><strong>Defendants named include:</strong> Jacksonville Portfolio Opportunity Phase I, L.P. and Jacksonville Portfolio Opportunity Phase III, L.P.</li>
+    <li><strong>Loans:</strong> the complaint cites a Building Loan Agreement dated on or about September 18, 2023, for two loans totalling $18,000,000.</li>
+    <li><strong>Lis Pendens:</strong> Notice of Lis Pendens recorded at Book 21924, Pages 294&ndash;297.</li>
+    <li><strong>Trial:</strong> non-jury trial set for June 21, 2027, before Judge Virginia B. Norton.</li>
+    <li><strong>Case number:</strong> masked on UniCourt. It awaits a direct lookup on Duval County Clerk CORE (<a href="https://core.duvalclerk.com/" rel="noopener noreferrer">core.duvalclerk.com</a>).</li>
+    <!-- APPEND NEW DUVAL COUNTY DETAILS HERE -->
+  </ul>
+
+  <h3>Pinellas County, Florida: Official Records</h3>
+  <ul>
+    <li>FCP Tampa 01 LP ("Faris Residences Largo") acquired its Largo property on March 26, 2024, for $17,500,000 (Official Records Book 22745, Page 1667).</li>
+    <li>Fannie Mae financing statements were recorded on March 26, 2024 and December 2, 2025.</li>
+    <li>No foreclosures or mechanic's liens were found.</li>
+    <!-- APPEND NEW PINELLAS COUNTY DETAILS HERE -->
+  </ul>
+  <!-- APPEND NEW PUBLIC RECORDS HERE -->
+</section>
+<!-- END SECTION: OTHER PUBLIC RECORDS -->
+
+<!-- ============================================================
+     SECTION: VENICE PARK - RECORDED DEED VS. PUBLISHED PRICE (v3)
+     ============================================================ -->
+<section id="venice">
+  <h2>Venice Park &mdash; Recorded Deed vs. Published Price</h2>
+  <p>Venice Park (formerly Advenir at Monterrey), 1001 Center Rd, Venice, Sarasota County, Florida (parcel 0422130001). The two sets of figures below are set side by side as they appear in the records. This page draws no conclusion about why they differ.</p>
+  <div class="tablewrap">
+  <table>
+    <thead><tr><th>Source</th><th>What it states</th><th class="num">Figure (USD)</th></tr></thead>
+    <tbody>
+      <tr><td>Sarasota County Clerk Official Records: Special Warranty Deed, instrument 2022200019, dated December 23, 2022 (recorded December 27, 2022); documentary stamp tax $257,735.80. Recorded consideration as listed by the Sarasota County Property Appraiser for this instrument.</td><td>Transfer from ADVENIR@MONTERREY, LLC to four tenants in common: VENICE PARK HOLDINGS, LP (92.555%), SI-VENICE PARK, LLC (3.180%), DC VENICE PARK, LLC (2.544%), and SEED FINANCIAL HOLDINGS, LLC (1.721%).</td><td class="num">$36,819,400</td></tr>
+      <tr><td>Sarasota County Clerk Official Records: Multifamily Mortgage, instrument 2022200020, and Assignment of Security Instrument, instrument 2022200022 (both recorded December 27, 2022)</td><td>Freddie Mac Loan No. 509415547; principal amount of the note $34,700,000.00.</td><td class="num">$34,700,000.00</td></tr>
+      <tr><td>Archived FCP &ldquo;Venice Park&rdquo; deal page (Wayback Machine snapshots December 6, 2023 and February 17, 2026)</td><td>&ldquo;Purchase Price: $62,300,000&rdquo;. The same page lists a capital goal of $5,800,000 (shown as fully raised) and a separate &ldquo;Renovation Budget&rdquo; of $3,400,000.</td><td class="num">$62,300,000</td></tr>
+      <tr><td>Archived FCP blog post by Mark Faris, September 19, 2023, &ldquo;Our VenicePark Property: Insights into a Successful Investment&rdquo;</td><td>&ldquo;With a purchase price of $62.3m or $256k per unit&rdquo;; &ldquo;Joanna and I have personally invested $250,000 into this deal&rdquo;.</td><td class="num">$62,300,000</td></tr>
+      <tr><td><strong>Difference</strong></td><td>FCP&rsquo;s published &ldquo;Purchase Price&rdquo; ($62,300,000) minus the recorded consideration ($36,819,400).</td><td class="num"><strong>$25,480,600</strong></td></tr>
+    </tbody>
+  </table>
+  </div>
+  <ul>
+    <li><strong>Foreclosure and lien check:</strong> Sarasota County Clerk Official Records, verified through December 22, 2026, show zero foreclosures, lis pendens, or liens for the Venice Park owners.</li>
+    <li><strong>Title holders:</strong> none of the four owner names on the deed contains &ldquo;Faris&rdquo; or &ldquo;FCP&rdquo;. FCP&rsquo;s archived deal page and blog post describe Venice Park as an FCP investment.</li>
+    <li class="src">Sources: Sarasota County Clerk Official Records, instruments 2022200019, 2022200020 and 2022200022 (<a href="https://www.sarasotaclerk.com/" rel="noopener noreferrer">sarasotaclerk.com</a>); Sarasota County Property Appraiser, parcel 0422130001 (<a href="https://www.sarasotapropertyappraiser.gov/propertysearch/parcel/details/0422130001" rel="noopener noreferrer">parcel record</a>); archived deal page <a href="https://web.archive.org/web/20231206212508/https://www.fariscapitalpartners.com/venice-park/" rel="noopener noreferrer">December 6, 2023 snapshot</a> and <a href="https://web.archive.org/web/20260217121316/https://www.fariscapitalpartners.com/venice-park/" rel="noopener noreferrer">February 17, 2026 snapshot</a>; archived blog post <a href="https://web.archive.org/web/20231206212450/https://www.fariscapitalpartners.com/project/our-venicepark-property-insights-into-a-successful-investment/" rel="noopener noreferrer">December 6, 2023 snapshot</a>.</li>
+  </ul>
+</section>
+<!-- END SECTION: VENICE PARK -->
+
+
+<!-- ============================================================
+     SECTION: JACKSONVILLE PRE-PURCHASE PUBLIC RECORD VS. MARKETING (v3)
+     ============================================================ -->
+<section id="jaxhistory">
+  <h2>Jacksonville Pre-Purchase Public Record vs. Marketing</h2>
+  <p>The three Jacksonville properties were former motels or hotels, acquired in October&ndash;December 2022. The items below place local news reports beside FCP&rsquo;s own published descriptions. They are quoted as reported; this page draws no conclusion about what investors were told in documents that are not public.</p>
+  <div class="tablewrap">
+  <table>
+    <thead><tr><th>Property</th><th>Public news record</th><th>Source</th></tr></thead>
+    <tbody>
+      <tr><td>8220 Dix Ellis Trail (former America&rsquo;s Best Inn)</td><td>Reported that the Jacksonville Sheriff&rsquo;s Office had 826 calls for service to the motel since January 1, 2021; that Building No. 1 was &ldquo;deemed structurally unsafe and condemned&rdquo;; and that the city filed an injunction in June 2021 declaring the motel a public nuisance.</td><td><em>News4JAX</em>, April 21, 2022: <a href="https://www.news4jax.com/news/local/2022/04/21/jacksonville-police-called-to-baymeadows-motel-more-than-800-times-since-january-2021/" rel="noopener noreferrer">news4jax.com</a></td></tr>
+      <tr><td>8255 Dix Ellis Trail (former Days Inn)</td><td>Reported that eviction judgments in March&ndash;April 2023 said &ldquo;The subject property is under a 24/7 &lsquo;Fire Watch&rsquo;&rdquo; and that the property &ldquo;has been determined to be unsafe and a risk to public health and safety&rdquo;. (These judgments are dated after the December 2022 purchase.)</td><td><em>Jacksonville Daily Record</em>, September 20, 2023: <a href="https://www.jaxdailyrecord.com/news/2023/sep/20/three-south-jacksonville-hotels-being-transformed-into-apartments/" rel="noopener noreferrer">jaxdailyrecord.com</a></td></tr>
+      <tr><td>5649 Cagle Road (former Zen Living / Days Inn)</td><td>Reported that tenants were told to vacate after &ldquo;the fire marshal and code enforcement inspected the complex and found unsafe and hazardous conditions as it related to electrical wiring and fire protection systems.&rdquo; The <em>Jacksonville Daily Record</em> (September 20, 2023) reports the building was built in 1971.</td><td><em>News4JAX</em>, August 5, 2020: <a href="https://www.news4jax.com/news/local/2020/08/05/jacksonville-motel-tenants-given-hours-to-vacate/" rel="noopener noreferrer">news4jax.com</a></td></tr>
+    </tbody>
+  </table>
+  </div>
+  <h3>What FCP published</h3>
+  <ul>
+    <li><strong>Archived FCP deal pages</strong> for Elevate at Baymeadows East, Baymeadows West and Elevate at Southside (Wayback Machine snapshots, December 6, 2023) state: &ldquo;Acquired 3 Hotel buildings (Bacopa, Ellis 1, Ellis 2) on 8.5 Acres - Mid-1980&rsquo;s garden style.&rdquo; The visible deal text does not mention the police calls, condemnation, nuisance injunction, fire watch, or fire-marshal and code findings reported above.
+      <ul class="src">
+        <li><a href="https://web.archive.org/web/20231206212844/https://www.fariscapitalpartners.com/elevate-at-baymeadows-east/" rel="noopener noreferrer">Elevate at Baymeadows East</a></li>
+        <li><a href="https://web.archive.org/web/20231206195756/https://www.fariscapitalpartners.com/elevate-at-baymeadows-west/" rel="noopener noreferrer">Elevate at Baymeadows West</a></li>
+        <li><a href="https://web.archive.org/web/20231206215212/https://www.fariscapitalpartners.com/elevate-at-southside/" rel="noopener noreferrer">Elevate at Southside</a></li>
+      </ul></li>
+    <li><strong>FCP Info Booklet</strong> (PDF created February 27, 2024) states: &ldquo;We invest in low crime areas, with a blossoming population and a diversified employment landscape&rdquo; and &ldquo;We&rsquo;re not looking at properties constructed before 1980, ensuring we avoid the pitfalls of higher maintenance costs and reduced buyer interest associated with older builds.&rdquo;</li>
+    <li>The news reports above describe conditions under prior owners. Whether FCP&rsquo;s Offering Memorandum or other investor documents addressed this history cannot be checked from public sources.</li>
+  </ul>
+</section>
+<!-- END SECTION: JACKSONVILLE PRE-PURCHASE PUBLIC RECORD -->
+
+
+<!-- ============================================================
+     SECTION: ARCHIVED RETURN CLAIMS VS. FORECLOSURE REALITY (v4)
+     ============================================================ -->
+<section id="returns">
+  <h2>Archived Return Claims vs. Foreclosure Reality</h2>
+  <p>The figures below are quoted from archived or public FCP pages, posts and videos. A Wayback Machine &ldquo;snapshot&rdquo; date is the date the Internet Archive captured the page; it shows the page was public by then, not necessarily when it was first published. Wayback timestamps are recorded in UTC. This section places FCP&rsquo;s published projections beside later public records and draws no conclusion beyond what those records show.</p>
+
+  <h3>Jacksonville: three &ldquo;Elevate&rdquo; deal pages</h3>
+  <div class="tablewrap">
+  <table>
+    <thead><tr><th>Deal page</th><th>Return wording on the archived page</th><th>Equity multiple</th><th>Hold period</th><th>Snapshots checked</th><th>Disclaimer on those snapshots?</th></tr></thead>
+    <tbody>
+      <tr><td>Elevate at Baymeadows East (105 units)</td><td>&ldquo;Projected Average Annualized Returns 22%&rdquo;</td><td>&ldquo;Equity Multiple 2X+&rdquo;</td><td>&ldquo;5 Years&rdquo;</td><td><a href="https://web.archive.org/web/20231206212844/https://www.fariscapitalpartners.com/elevate-at-baymeadows-east/" rel="noopener noreferrer">Dec 6, 2023</a>; <a href="https://web.archive.org/web/20240519150427/https://www.fariscapitalpartners.com/elevate-at-baymeadows-east/" rel="noopener noreferrer">May 19, 2024</a>; <a href="https://web.archive.org/web/20240815222721/https://www.fariscapitalpartners.com/elevate-at-baymeadows-east/" rel="noopener noreferrer">Aug 15, 2024</a></td><td>No disclaimer text; no footer link to a disclaimer</td></tr>
+      <tr><td>Elevate at Baymeadows West (115 units)</td><td>&ldquo;Projected Average Annualized Returns 22%&rdquo;</td><td>&ldquo;Equity Multiple 2X+&rdquo;</td><td>&ldquo;5 Years&rdquo;</td><td><a href="https://web.archive.org/web/20231206195756/https://www.fariscapitalpartners.com/elevate-at-baymeadows-west/" rel="noopener noreferrer">Dec 6, 2023</a>; <a href="https://web.archive.org/web/20240416063928/https://www.fariscapitalpartners.com/elevate-at-baymeadows-west/" rel="noopener noreferrer">Apr 16, 2024</a>; <a href="https://web.archive.org/web/20240718005247/https://www.fariscapitalpartners.com/elevate-at-baymeadows-west/" rel="noopener noreferrer">Jul 18, 2024</a>; <a href="https://web.archive.org/web/20241008233947/https://www.fariscapitalpartners.com/elevate-at-baymeadows-west/" rel="noopener noreferrer">Oct 8, 2024</a></td><td>No disclaimer text; no footer link to a disclaimer</td></tr>
+      <tr><td>Elevate at Southside (109 units)</td><td>&ldquo;Projected Annual Rate of Return 22.0%&rdquo;</td><td>&ldquo;Equity Multiple 2X+&rdquo;</td><td>&ldquo;5 Years&rdquo;</td><td><a href="https://web.archive.org/web/20231206215212/https://www.fariscapitalpartners.com/elevate-at-southside/" rel="noopener noreferrer">Dec 6, 2023</a>; <a href="https://web.archive.org/web/20240519152934/https://www.fariscapitalpartners.com/elevate-at-southside/" rel="noopener noreferrer">May 19, 2024</a>; <a href="https://web.archive.org/web/20240815224621/https://www.fariscapitalpartners.com/elevate-at-southside/" rel="noopener noreferrer">Aug 15, 2024</a></td><td>No disclaimer text; no footer link to a disclaimer</td></tr>
+      <tr><td>FCP homepage cards (all three Jacksonville deals)</td><td>&ldquo;22.0% Projected Annual Returns&rdquo; on each card</td><td>&mdash;</td><td>&mdash;</td><td><a href="https://web.archive.org/web/20230927162208/https://www.fariscapitalpartners.com/" rel="noopener noreferrer">Sep 27, 2023</a>; <a href="https://web.archive.org/web/20231206214749/https://www.fariscapitalpartners.com/" rel="noopener noreferrer">Dec 6, 2023</a>; <a href="https://web.archive.org/web/20240322003015/https://www.fariscapitalpartners.com/" rel="noopener noreferrer">Mar 22, 2024</a>; <a href="https://web.archive.org/web/20240503005316/https://www.fariscapitalpartners.com/" rel="noopener noreferrer">May 3, 2024</a></td><td>No disclaimer text; no footer link to a disclaimer</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <ul>
+    <li><strong>Archive range:</strong> the three deal pages are archived from December 6, 2023 to October 8, 2024. The homepage cards appear from September 27, 2023 to May 3, 2024; by the <a href="https://web.archive.org/web/20240912165519/https://www.fariscapitalpartners.com/" rel="noopener noreferrer">September 12, 2024 homepage snapshot</a> the Jacksonville cards no longer appear. FCP&rsquo;s archived &ldquo;Previous Deals&rdquo; listing (<a href="https://web.archive.org/web/20231206204322/https://www.fariscapitalpartners.com/category/previous-deals/" rel="noopener noreferrer">December 6, 2023 snapshot</a>) dates the three Elevate entries &ldquo;Jul 12, 2023&rdquo;.</li>
+    <li><strong>Live site:</strong> as of December 27, 2026, <span class="src">fariscapitalpartners.com/elevate-at-baymeadows-east/, /elevate-at-baymeadows-west/ and /elevate-at-southside/</span> return HTTP 404.</li>
+    <li><strong>Disclaimer context:</strong> a separate FCP <span class="src">/disclaimer/</span> page exists; its earliest archive capture is <a href="https://web.archive.org/web/20250712125741/https://www.fariscapitalpartners.com/disclaimer/" rel="noopener noreferrer">July 12, 2025</a>, and it reads &ldquo;Disclaimer &ndash; Updated August 28, 2023&rdquo;. Whether the Jacksonville deal pages linked to it before mid-2025 cannot be confirmed from the captures.</li>
+    <li><strong>Later court record:</strong> on May 27, 2026, Post Road Real Estate Finance LLC filed a foreclosure over two loans totalling $18,000,000 against Jacksonville Portfolio Opportunity Phase I, L.P. and Phase III, L.P. A Notice of Lis Pendens was recorded at Duval County Book 21924, Pages 294&ndash;297 (per a UniCourt docket summary; see <a href="#other">Other Public Records</a>).</li>
+    <li><strong>Side by side:</strong> FCP&rsquo;s archived Jacksonville pages presented 22% / 22.0% as a projected average annualized return (Southside: &ldquo;Projected Annual Rate of Return&rdquo;), with a &ldquo;2X+&rdquo; equity multiple over a &ldquo;5 Years&rdquo; hold; the pages label these figures as projections. About three and a half years after the July 12, 2023 listing date, the senior lender filed the May 27, 2026 foreclosure covering two of the three Jacksonville ownership entities. A senior-lender foreclosure puts limited-partner equity at severe risk, because the lender is paid before equity holders. However, the final outcome for investors depends on the foreclosure sale or any workout, and on investor statements, none of which are public. No public source reviewed states an actual investor loss figure.</li>
+  </ul>
+
+  <h3>Other deals and site-wide claims</h3>
+  <div class="tablewrap">
+  <table>
+    <thead><tr><th>Deal / scope</th><th>Projected return stated</th><th>Source</th><th>Link</th></tr></thead>
+    <tbody>
+      <tr><td>Venice Park</td><td>19.5%</td><td>Blog post by Mark Faris dated September 19, 2023: &ldquo;Moreover, the projected returns stand at an impressive 19.5% annualized, making it a lucrative venture for all stakeholders.&rdquo; The archived deal page also lists &ldquo;Projected Average Annualized Returns 19.5%&rdquo; and &ldquo;Equity Multiple 2X&rdquo;.</td><td><a href="https://web.archive.org/web/20231206212450/https://www.fariscapitalpartners.com/project/our-venicepark-property-insights-into-a-successful-investment/" rel="noopener noreferrer">Blog, Dec 6, 2023 snapshot</a>; <a href="https://web.archive.org/web/20231206212508/https://www.fariscapitalpartners.com/venice-park/" rel="noopener noreferrer">Deal page, Dec 6, 2023 snapshot</a></td></tr>
+      <tr><td>Newnan</td><td>20.03%&ndash;22.63% (by investment size)</td><td>YouTube video uploaded July 30, 2025 (about 13:17&ndash;15:34): &ldquo;anything between $100,000 to $249,900 is is getting paid at a 20.03% 03%. And then once you hit 250 to 750, then it it jumps up about 1.2 uh% &hellip; anything over 750, you can see is 22.63.&rdquo; The homepage card listed &ldquo;Projected Average Annualized Returns 20.00%&rdquo;.</td><td><a href="https://www.youtube.com/watch?v=kAdS0lBD-FQ" rel="noopener noreferrer">youtube.com/watch?v=kAdS0lBD-FQ</a>; <a href="https://web.archive.org/web/20251213015506/https://www.fariscapitalpartners.com/" rel="noopener noreferrer">Homepage, Dec 13, 2025 snapshot</a></td></tr>
+      <tr><td>Charleston portfolio</td><td>20.80%</td><td>Deal page: &ldquo;Projected Average Annualized Returns 20.80% &hellip; Equity Multiple 2.04x&rdquo;.</td><td><a href="https://web.archive.org/web/20240301044747/https://www.fariscapitalpartners.com/faris-residences-charleston-portfolio/" rel="noopener noreferrer">Mar 1, 2024 snapshot</a></td></tr>
+      <tr><td>Smyrna</td><td>19&ndash;21%</td><td>Homepage card: &ldquo;Faris Residences Smyrna &hellip; Projected Average Annualized Returns 19-21% Equity Multiple 2X&rdquo;.</td><td><a href="https://web.archive.org/web/20260905082538/https://www.fariscapitalpartners.com/" rel="noopener noreferrer">Sep 5, 2026 snapshot</a></td></tr>
+      <tr><td>Largo</td><td>18.50%</td><td>Deal page: &ldquo;Projected Average Annualized Returns 18.50% &hellip; Equity Multiple 1.93x&rdquo;.</td><td><a href="https://web.archive.org/web/20231206213824/https://www.fariscapitalpartners.com/faris-residences-largo/" rel="noopener noreferrer">Dec 6, 2023 snapshot</a></td></tr>
+      <tr><td>Site-wide</td><td>15&ndash;20%</td><td>Homepage: &ldquo;15-20% Projected annual returns&rdquo;. FAQ: &ldquo;we typically pursue deals that project 15%-20% AAR (annualized rate of return)&rdquo; (the same answer says returns &ldquo;never carry guaranteed outcomes&rdquo;).</td><td><a href="https://web.archive.org/web/20231206214749/https://www.fariscapitalpartners.com/" rel="noopener noreferrer">Homepage, Dec 6, 2023 snapshot</a>; <a href="https://web.archive.org/web/20231206204614/https://www.fariscapitalpartners.com/faqs/" rel="noopener noreferrer">FAQ, Dec 6, 2023 snapshot</a></td></tr>
+    </tbody>
+  </table>
+  </div>
+  <ul>
+    <li>No 23% claim and no deal-specific 17% claim were found in the public web, Wayback Machine, YouTube and LinkedIn sources checked. The highest specific figures found were 22% (Jacksonville deal pages) and 22.63% (Newnan video, largest investment tier).</li>
+    <li><strong>Paid ad libraries:</strong> on December 27, 2026, the Meta Ad Library (Facebook and Instagram) and the Google Ads Transparency Center showed 0 active ads for &ldquo;Faris Capital Partners&rdquo;, FCP&rsquo;s official pages, fariscapitalpartners.com, or &ldquo;Mark Faris&rdquo;. Meta keeps non-political ads visible only while they are active, so older campaigns would not appear.</li>
+  </ul>
+</section>
+<!-- END SECTION: ARCHIVED RETURN CLAIMS -->
+
+
+<!-- ============================================================
+     SECTION: PORTFOLIO STATUS (v3)
+     ============================================================ -->
+<section id="portfolio">
+  <h2>Portfolio Status: FCP Raises and Properties</h2>
+  <p>Status as found on December 27, 2026, updated in v4 with South Carolina deed records and Georgia GIS owner records. A county portal or index that has not yet been searched directly is listed as not checked, not as a clean result.</p>
+  <div class="tablewrap">
+  <table>
+    <thead><tr><th>#</th><th>Raise / property</th><th>Location</th><th>Recorded owner and deed price (v4)</th><th>Foreclosure / lien status found</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td>Jacksonville Portfolio Opportunity (Elevate at Baymeadows East, Baymeadows West, and Southside)</td><td>Jacksonville, Duval County, FL</td><td>Not checked in v4.</td><td><strong>Foreclosure filed May 27, 2026</strong> by Post Road Real Estate Finance LLC against Phase I, L.P. and Phase III, L.P. over $18,000,000 in loans (per a UniCourt docket summary). Separate lien suits by Carpet Company III, Inc. reported against Phase III (filed December 31, 2025) and Phase II (filed June 17, 2026), per UniCourt daily lists.</td></tr>
+      <tr><td>2</td><td>Venice Park (formerly Advenir at Monterrey)</td><td>Venice, Sarasota County, FL</td><td>Four tenants in common (none named Faris or FCP). Recorded consideration $36,819,400 (deed 2022200019) vs. FCP&rsquo;s published &ldquo;Purchase Price&rdquo; of $62,300,000.</td><td><strong>Confirmed clean on the Sarasota County Clerk:</strong> zero foreclosures, lis pendens, or liens (Official Records verified through December 22, 2026).</td></tr>
+      <tr><td>3</td><td>Faris Residences Largo (FCP Tampa 01 LP)</td><td>Largo, Pinellas County, FL</td><td>FCP Tampa 01 LP. $17,500,000 (Book 22745, Page 1667).</td><td><strong>Confirmed clean on the Pinellas County Clerk:</strong> no foreclosures or mechanic&rsquo;s liens found.</td></tr>
+      <tr><td>4</td><td>Faris Residences Charleston (Epson Oaks, Moncks Corner; Churchill, Goose Creek)</td><td>Berkeley County, SC</td><td><strong>Faris Residences Moncks Corner LP</strong>: Berkeley County deed Book 4848, Page 772 (recorded May 2, 2024), affidavit consideration <strong>$11,500,000</strong>. <strong>Faris Residences Goose Creek LP</strong>: Book 4848, Page 779 (May 2, 2024), <strong>$12,000,000</strong>. Combined <strong>$23,500,000</strong>, matching FCP&rsquo;s published $23.5M portfolio price. Assumed Fannie Mae loans (unpaid balances $6,250,000 and $6,600,000) plus supplemental Berkadia/Fannie Mae mortgages ($1,422,000 and $1,692,000).</td><td>No foreclosure, lis pendens or tax lien indexed in the Berkeley County deed records. Two 2026 Ferguson Enterprises mechanic&rsquo;s liens: <strong>$16,138.53</strong> on Goose Creek (recorded May 7, 2026, Book 5569, Page 200), released October 26, 2026 (Book 5750, Page 476); <strong>$13,501.73</strong> on Moncks Corner (recorded June 12, 2026, Book 5611, Page 96), released July 13, 2026 (Book 5643, Page 734). SC civil court dockets not checked.</td></tr>
+      <tr><td>5</td><td>Faris Residences Strawberry Station (formerly Sugarhouse Townhomes)</td><td>Moncks Corner, Berkeley County, SC</td><td><strong>FCP Charleston 02 LP</strong>: Berkeley County deed Book 5085, Page 111 (recorded January 21, 2025), consideration <strong>$5,550,000</strong>, matching FCP&rsquo;s published $5.55M. Regions Bank mortgage, maximum principal $3,970,000 (Freddie Mac loan no. 505033909).</td><td>No liens indexed other than the mortgage and its assignments. No foreclosure, lis pendens or tax lien indexed in the Berkeley County deed records. SC civil court dockets not checked.</td></tr>
+      <tr><td>6</td><td>Faris Residences Georgetown (formerly Reserve at Rosemont)</td><td>Georgetown County, SC</td><td><strong>FCP Holdings 01 LP</strong>: Georgetown County deed Book 4880, Page 355 (recorded September 2, 2025), consideration <strong>$6,625,000</strong>, matching FCP&rsquo;s published $6,625,000. Both recorded tax affidavits show a typed $6,125,000 struck through with $6,625,000 written in; the documents do not state why. Berkadia Commercial Mortgage $4,650,000, assigned to Fannie Mae.</td><td>No lien, lis pendens or foreclosure indexed under FCP Holdings 01 LP in the Georgetown County deed records. Not listed on the Georgetown County 2026 tax sale list. SC civil court dockets not checked.</td></tr>
+      <tr><td>7</td><td>Faris Residences Newnan</td><td>Newnan, Coweta County, GA</td><td><strong>FCP Holdings 02 LP</strong> (Coweta County GIS owner), parcel <strong>N57B 093</strong>. Deed price and mortgage not retrieved: Georgia deed records (GSCCCA) require a login.</td><td>Liens, foreclosures and court records not checked.</td></tr>
+      <tr><td>8</td><td>Faris Residences Smyrna (formerly Brighton Way)</td><td>Smyrna, Cobb County, GA</td><td><strong>FCP Holdings 03 LP</strong> (Cobb County GIS owner), PIN <strong>17070700230</strong>. Deed price and mortgage not retrieved: GSCCCA requires a login and Cobb Landmark is a JavaScript application.</td><td>Not listed on the Cobb County Tax Commissioner&rsquo;s December 2026 delinquent tax list. Liens, foreclosures and court records not checked.</td></tr>
+      <tr><td>9</td><td>FCP Holdings 04</td><td>Property not publicly identified</td><td>Property not publicly identified.</td><td>No property identified, so no property-level check was possible.</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="note"><strong>v4 note:</strong> All three verified South Carolina deeds match FCP&rsquo;s published purchase prices, which makes Venice Park&rsquo;s $25.48M deed gap stand out even more.</p>
+  <p class="src">FCP&rsquo;s own posts in October 2026 describe a current portfolio of seven properties: Largo, Smyrna, Newnan, Georgetown, and three Charleston-area properties (Goose Creek, Moncks Corner, and Strawberry Station). Jacksonville and Venice are not in that list of seven. (<a href="https://www.fariscapitalpartners.com/blogs/weve-taken-the-keys-a-full-update-on-the-faris-capital-partners-property-management-transition" rel="noopener noreferrer">FCP blog, October 8, 2026</a>)</p>
+</section>
+<!-- END SECTION: PORTFOLIO STATUS -->
+
+
+<!-- ============================================================
+     SECTION: HOW ANYONE CAN VERIFY THESE RECORDS INDEPENDENTLY
+     APPEND NEW SOURCES: add a new <li> before the END comment.
+     ============================================================ -->
+<section id="verify">
+  <h2>How Anyone Can Verify These Records Independently</h2>
+  <ol>
+    <li><strong>SEC EDGAR (sec.gov), free.</strong> Open the four Form D links in the table above, or search by issuer name or CIK at <a href="https://www.sec.gov/edgar/search/" rel="noopener noreferrer">https://www.sec.gov/edgar/search/</a>. Check Item 16 for estimated payments to insiders.</li>
+    <li><strong>SEDAR+ (sedarplus.ca), free.</strong> Search profiles by issuer name, for example "FCP Tampa 01 Ontario LP" (profile 000103368), "FCP Holdings 02 Ontario LP" (profile 000110560), or "FCP Charleston Portfolio 01 Ontario LP" (profile 000103246), or by short keywords such as "FCP", "Faris", "Jacksonville", or "Elevate". Open the Form 45-106F1 reports to check distribution dates, filing dates, purchaser counts, amounts, and dealer compensation.</li>
+    <li><strong>CSA National Registration Search (aretheyregistered.ca), free.</strong> Search names such as "Mark Faris", "Faris Capital Partners", and "Faris Team" to see registration status.</li>
+    <li><strong>Florida Division of Corporations (search.sunbiz.org), free.</strong> Search entity names ("FCP", "Faris") and officer names to find related U.S. entity records.</li>
+    <li><strong>Ontario Securities Commission records, for filings before July 25, 2023.</strong> Pre-2023 Ontario exempt distribution records can be requested through <a href="https://www.osc.ca/en/about-us/contact-us/accessing-osc-records" rel="noopener noreferrer">the OSC's accessing records page</a> (fees apply). See also the <a href="https://www.osc.ca/en/industry/companies/selling-securities-ontario/exempt-market/exempt-distributions-summary" rel="noopener noreferrer">OSC exempt distributions summary</a>.</li>
+    <li><strong>Duval County Clerk CORE (core.duvalclerk.com), free.</strong> Search parties "Post Road Real Estate Finance" and "Jacksonville Portfolio Opportunity" to confirm the foreclosure docket and obtain the case number.</li>
+    <li><strong>Pinellas County Clerk Official Records.</strong> Look up Official Records Book 22745, Page 1667, or search "FCP Tampa 01 LP".</li>
+    <li><strong>The Ontario Gazette (ontario.ca/search/ontario-gazette), free.</strong> Search "Faris Team Mortgage Brokerage" for the Bill Pr13 notices.</li>
+    <li><strong>Sarasota County Clerk Official Records (sarasotaclerk.com).</strong> Look up instruments 2022200019 (deed), 2022200020 (mortgage) and 2022200022 (assignment), or search the Venice Park owner names, for the Venice Park records.</li>
+    <li><strong>Sarasota County Property Appraiser (sarasotapropertyappraiser.gov).</strong> Look up parcel 0422130001 (1001 Center Rd, Venice) for the recorded consideration and sales history.</li>
+    <li><strong>Wayback Machine (web.archive.org).</strong> Open the archived FCP Venice Park and Jacksonville deal pages and the September 19, 2023 blog post linked above to see what FCP published.</li>
+    <li><strong>Wayback Machine return-claim snapshots.</strong> Open the archived Jacksonville, Venice Park, Charleston, Largo and homepage snapshots linked in <a href="#returns">Archived Return Claims vs. Foreclosure Reality</a>.</li>
+    <li><strong>Berkeley County SC Register of Deeds (search.berkeleydeeds.com).</strong> Search the owner names &ldquo;Faris Residences Moncks Corner LP&rdquo;, &ldquo;Faris Residences Goose Creek LP&rdquo; and &ldquo;FCP Charleston 02 LP&rdquo;, or look up Book 4848, Pages 772 and 779, and Book 5085, Page 111.</li>
+    <li><strong>Georgetown County SC Register of Deeds (georgetowndeeds.com).</strong> Search &ldquo;FCP Holdings 01 LP&rdquo; or look up Book 4880, Page 355.</li>
+    <li><strong>Coweta County GA GIS and Cobb County GA tax assessor GIS.</strong> Look up parcel N57B 093 (Newnan) and PIN 17070700230 (Smyrna) for the recorded owner. Georgia deed prices are on GSCCCA (search.gsccca.org), which requires a login.</li>
+    <!-- APPEND NEW VERIFICATION SOURCES HERE -->
+  </ol>
+</section>
+<!-- END SECTION: HOW ANYONE CAN VERIFY -->
+
+
+<!-- ============================================================
+     SECTION: CHANGELOG / UPDATES LOG
+     APPEND NEW ENTRIES: add a new <li> at the TOP of the list.
+     ============================================================ -->
+<section id="changelog">
+  <h2>Changelog / Updates Log</h2>
+  <ul>
+    <!-- APPEND NEW CHANGELOG ENTRIES HERE (newest first) -->
+    <li><strong>December 27, 2026 &middot; v4:</strong> Added &ldquo;Archived Return Claims vs. Foreclosure Reality&rdquo;: Wayback Machine snapshots of FCP&rsquo;s three Jacksonville &ldquo;Elevate&rdquo; deal pages (December 6, 2023 to October 8, 2024; now 404 on the live site) listing projected returns of 22% / 22.0%, &ldquo;Equity Multiple 2X+&rdquo; and a &ldquo;5 Years&rdquo; hold, with no disclaimer text on those snapshots, placed beside the May 27, 2026 $18,000,000 Post Road foreclosure; plus return figures for Venice Park (19.5%), Newnan (20.03%&ndash;22.63%), Charleston (20.8%), Smyrna (19&ndash;21%), Largo (18.50%) and site-wide (15&ndash;20%), and a note that the Meta Ad Library and Google Ads Transparency Center showed 0 active ads on December 27, 2026. Updated the portfolio status table with verified South Carolina deed records (Charleston portfolio Book 4848, Pages 772 and 779; Strawberry Station Book 5085, Page 111; Georgetown Book 4880, Page 355, all matching FCP&rsquo;s published prices) and Georgia GIS owners (Newnan: FCP Holdings 02 LP; Smyrna: FCP Holdings 03 LP). Plain-English summary, highlights and verification list updated.</li>
+    <li><strong>December 27, 2026 &middot; v3:</strong> Added &ldquo;Venice Park &mdash; Recorded Deed vs. Published Price&rdquo; (Sarasota County Clerk instruments 2022200019, 2022200020 and 2022200022; recorded consideration $36,819,400 compared with FCP&rsquo;s published &ldquo;Purchase Price&rdquo; of $62,300,000; zero foreclosures, lis pendens, or liens). Added &ldquo;Jacksonville Pre-Purchase Public Record vs. Marketing&rdquo; (News4JAX and Jacksonville Daily Record reports beside FCP&rsquo;s archived deal pages and February 2024 Info Booklet). Added a portfolio status table for the nine FCP raises, and noted that FCP&rsquo;s October 2026 posts list seven current properties. Timeline, highlights, plain-English summary and verification list updated. Noted that a 2022&ndash;2026 Ontario Securities Commission public records request was submitted on December 27, 2026.</li>
+    <li><strong>December 27, 2026 &middot; v2:</strong> Added a plain-English "What These Filings Mean" section. Added the SEDAR+ profile for FCP Charleston Portfolio 01 Ontario LP (000103246; 0 public Form 45-106F1 filings listed) and noted that FCP Holdings 03 Ontario LP, FCP Holdings 04 Ontario LP and FCP Charleston 02 Ontario LP have no SEDAR+ profiles. Added the Duval County Post Road foreclosure (per UniCourt), Pinellas County Official Records for the FCP Tampa 01 LP Largo property, the SEC EDGAR confirmation that there are no other Form D filings, and the Ontario Gazette notices and Royal Assent citation for Bill Pr13. Timeline updated.</li>
+    <li><strong>December 27, 2026 &middot; v1:</strong> First publication. Includes four U.S. SEC Form D filings, SEDAR+ Form 45-106F1 ledgers for FCP Tampa 01 Ontario LP (nine distributions) and FCP Holdings 02 Ontario LP (three distributions), and Bill Pr13 dates.</li>
+  </ul>
+</section>
+<!-- END SECTION: CHANGELOG -->
+
+</main>
+
+<footer>
+  <p>This page compiles information from public regulatory filings and records for independent verification. It is not legal, financial, or investment advice. Please confirm every item against the original source.</p>
+</footer>
+
+</body>
+</html>
